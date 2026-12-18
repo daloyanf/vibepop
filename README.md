@@ -151,3 +151,14 @@ cp keystore.properties.example keystore.properties
 
 本项目采用 [MIT License](LICENSE) 授权许可。
 
+---
+
+## ⭐ Star History
+
+<a href="https://www.star-history.com/?repos=daloyanf%2Fvibepop&type=date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=daloyanf/vibepop&type=date&theme=dark&legend=top-left" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=daloyanf/vibepop&type=date&legend=top-left" />
+    <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=daloyanf/vibepop&type=date" />
+  </picture>
+</a>
