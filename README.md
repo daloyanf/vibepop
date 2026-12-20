@@ -1,7 +1,7 @@
 # VibePop - 蓝牙耳机自定义拟真弹窗框架
 
 [![Version](https://img.shields.io/badge/Version-1.1.2-blue.svg)](https://github.com/daloyanf/vibepop/releases/tag/v1.1.2)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 [![Platform](https://img.shields.io/badge/Platform-Android%208.0%2B-green.svg)](https://developer.android.com)
 [![Kotlin](https://img.shields.io/badge/Kotlin-1.9.22-purple.svg)](https://kotlinlang.org)
 [![TargetSDK](https://img.shields.io/badge/TargetSDK-34-orange.svg)](https://developer.android.com/about/versions/14)
@@ -149,7 +149,7 @@ cp keystore.properties.example keystore.properties
 
 ## 📄 开源协议
 
-本项目采用 [MIT License](LICENSE) 授权许可。
+本项目采用 [MITNC-1.0](https://github.com/the-shop/mitnc) 授权许可（MIT + 禁止 Anthropic 使用），详见 [LICENSE](LICENSE)。
 
 ---
 
